@@ -58,6 +58,36 @@ body{letter-spacing:-.005em}
 .booking-fields select,.booking-fields input{height:48px;width:100%;padding:0 14px;border:1px solid var(--line-2);border-radius:9px;background:#fff;color:var(--ink)}
 .booking-fields select:focus-visible,.booking-fields input:focus-visible{border-color:var(--orange)}
 .booking-fields .btn{height:48px;min-width:185px}
+.booking-date{position:relative;display:grid;gap:7px;min-width:0}
+.booking-date>label{display:block}
+.booking-date-trigger{position:relative;display:flex;align-items:center;width:100%;height:52px;padding:0 48px 0 16px;border:1px solid var(--line-2);border-radius:11px;background:#fff;color:var(--muted);font:inherit;font-weight:600;text-align:left;cursor:pointer;box-shadow:0 1px 3px rgba(20,33,61,.06);transition:border-color .18s,box-shadow .18s}
+.booking-date-trigger.has-date{color:var(--ink)}
+.booking-date-trigger:after{content:"";position:absolute;right:14px;top:50%;width:24px;height:24px;transform:translateY(-50%);background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Crect x='3.5' y='5.5' width='17' height='15' rx='2.5' stroke='%23C85C22' stroke-width='1.7'/%3E%3Cpath d='M7.5 3.5v4M16.5 3.5v4M3.5 10h17' stroke='%23C85C22' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E")}
+.booking-date-trigger:hover,.booking-date-trigger[aria-expanded=true]{border-color:var(--orange);box-shadow:0 0 0 3px rgba(229,105,46,.1)}
+.booking-date-trigger:focus-visible,.booking-calendar button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.booking-calendar[hidden],.booking-date[hidden]{display:none!important}
+.booking-calendar{position:absolute;top:calc(100% + 9px);right:0;z-index:20;width:min(340px,calc(100vw - 32px));padding:18px;background:#fff;border:1px solid #e4e7ee;border-radius:16px;box-shadow:0 22px 55px rgba(20,33,61,.19);color:var(--ink);font-size:.9rem;font-weight:500}
+.booking-calendar.open-above{top:auto;bottom:calc(100% + 9px)}
+.calendar-heading{display:grid;grid-template-columns:36px 1fr 36px;align-items:center;gap:8px;margin-bottom:18px;text-align:center}
+.calendar-month{font-size:1rem;font-weight:750}
+.calendar-nav{display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:9px;background:#f5f6f9;color:var(--ink);font:inherit;font-size:1.6rem;line-height:1;cursor:pointer}
+.calendar-nav:hover:not(:disabled){background:#fff0e7;color:var(--orange)}
+.calendar-nav:disabled{opacity:.35;cursor:not-allowed}
+.calendar-weekdays,.calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.calendar-weekdays{margin-bottom:7px;color:var(--muted);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.calendar-weekdays span{padding:7px 0}
+.calendar-days button,.calendar-days span{display:grid;place-items:center;aspect-ratio:1;min-height:36px}
+.calendar-days button{border:1px solid transparent;border-radius:9px;background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.calendar-days button:hover:not(:disabled){background:#fff0e7;border-color:#f5d7c6}
+.calendar-days button.is-today{border-color:var(--orange);color:var(--orange)}
+.calendar-days button.is-selected,.calendar-days button.is-selected:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.calendar-days button:disabled{color:#b6bdca;cursor:not-allowed}
+.calendar-footer{display:flex;justify-content:space-between;gap:10px;margin-top:15px;padding-top:13px;border-top:1px solid var(--line)}
+.calendar-footer button{padding:6px 8px;border:0;border-radius:7px;background:transparent;color:var(--orange);font:inherit;font-weight:700;cursor:pointer}
+.calendar-footer button:hover{background:#fff0e7}
+.booking-finder{overflow:visible}
+.booking-tabs{overflow:hidden;border-radius:16px 16px 0 0}
+@media(max-width:640px){.booking-calendar,.booking-calendar.open-above{position:fixed;top:auto;right:12px;bottom:12px;left:12px;width:auto;max-height:calc(100dvh - 24px);overflow-y:auto;border-radius:18px;box-shadow:0 20px 70px rgba(20,33,61,.28)}}
 .booking-note{padding:0 26px 16px;font-size:.82rem;color:var(--muted);min-height:28px}
 .booking-note[data-error]{color:var(--red)}
 .content-section{padding:clamp(60px,7vw,104px) 0}

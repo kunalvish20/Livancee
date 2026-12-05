@@ -8,7 +8,7 @@ const bookingFinder = `<form class="booking-finder" data-booking-finder aria-lab
   </div>
   <div class="booking-fields">
     <label>Centre<select name="centre" required><option value="">Select a centre</option><option value="delhi">Delhi — Ghitorni</option><option value="gurgaon">Gurgaon — NH-8</option></select></label>
-    <label class="booking-date">Preferred date<input type="date" name="date" required></label>
+    <div class="booking-date"><label for="booking-date-input">Preferred date</label><input id="booking-date-input" type="date" name="date" required></div>
     <button class="btn btn-primary" type="submit">Request a meeting room</button>
   </div>
   <p class="booking-note" role="status" aria-live="polite"></p>

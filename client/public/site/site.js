@@ -31,10 +31,58 @@
   if(finder){
     const tabs=[...finder.querySelectorAll('[role=tab]')], date=finder.elements.date, button=finder.querySelector('[type=submit]'), status=finder.querySelector('[role=status]');
     const today=new Date();date.min=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');
+    const dateField=date.closest('.booking-date');
+    const calendar=document.createElement('div');
+    calendar.className='booking-calendar';
+    calendar.id='booking-calendar';
+    calendar.hidden=true;
+    calendar.setAttribute('role','dialog');
+    calendar.setAttribute('aria-label','Choose a preferred date');
+    calendar.innerHTML='<div class="calendar-heading"><button type="button" class="calendar-nav" data-month="prev" aria-label="Previous month">‹</button><strong class="calendar-month" aria-live="polite"></strong><button type="button" class="calendar-nav" data-month="next" aria-label="Next month">›</button></div><div class="calendar-weekdays" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div><div class="calendar-days"></div><div class="calendar-footer"><button type="button" data-calendar-action="clear">Clear</button><button type="button" data-calendar-action="today">Today</button></div>';
+    const dateTrigger=document.createElement('button');
+    dateTrigger.type='button';
+    dateTrigger.className='booking-date-trigger';
+    dateTrigger.setAttribute('aria-haspopup','dialog');
+    dateTrigger.setAttribute('aria-controls',calendar.id);
+    dateTrigger.setAttribute('aria-expanded','false');
+    date.type='hidden';date.required=false;
+    dateField.append(dateTrigger,calendar);
+    const pad=n=>String(n).padStart(2,'0');
+    const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+    const parse=value=>{const [year,month,day]=value.split('-').map(Number);return new Date(year,month-1,day);};
+    const longDate=new Intl.DateTimeFormat('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+    const shortDate=new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'short',year:'numeric'});
+    let shownMonth=new Date(today.getFullYear(),today.getMonth(),1);
+    const updateTrigger=()=>{dateTrigger.textContent=date.value?shortDate.format(parse(date.value)):'Choose a date';dateTrigger.classList.toggle('has-date',!!date.value);};
+    const renderCalendar=()=>{
+      const year=shownMonth.getFullYear(),month=shownMonth.getMonth(),days=new Date(year,month+1,0).getDate();
+      calendar.querySelector('.calendar-month').textContent=new Intl.DateTimeFormat('en-IN',{month:'long',year:'numeric'}).format(shownMonth);
+      calendar.querySelector('[data-month="prev"]').disabled=year===today.getFullYear()&&month===today.getMonth();
+      const grid=calendar.querySelector('.calendar-days');grid.replaceChildren();
+      for(let i=0;i<shownMonth.getDay();i++){const blank=document.createElement('span');blank.setAttribute('aria-hidden','true');grid.append(blank);}
+      for(let day=1;day<=days;day++){
+        const value=iso(new Date(year,month,day));
+        const cell=document.createElement('button');cell.type='button';cell.textContent=day;cell.value=value;
+        cell.setAttribute('aria-label',longDate.format(parse(value)));
+        if(value===date.min)cell.classList.add('is-today');
+        if(value===date.value){cell.classList.add('is-selected');cell.setAttribute('aria-pressed','true');}
+        if(value<date.min)cell.disabled=true;
+        grid.append(cell);
+      }
+    };
+    const closeCalendar=(returnFocus=false)=>{calendar.hidden=true;dateTrigger.setAttribute('aria-expanded','false');if(returnFocus)dateTrigger.focus();};
+    const openCalendar=()=>{shownMonth=date.value?new Date(parse(date.value).getFullYear(),parse(date.value).getMonth(),1):new Date(today.getFullYear(),today.getMonth(),1);renderCalendar();calendar.hidden=false;calendar.classList.remove('open-above');if(window.innerWidth>640){const bounds=calendar.getBoundingClientRect();if(bounds.bottom>window.innerHeight-12&&dateField.getBoundingClientRect().top>bounds.height+12)calendar.classList.add('open-above');}dateTrigger.setAttribute('aria-expanded','true');(calendar.querySelector('.is-selected')||calendar.querySelector('.is-today')||calendar.querySelector('.calendar-days button:not(:disabled)'))?.focus();};
+    const chooseDate=value=>{date.value=value;updateTrigger();closeCalendar(true);status.textContent='';delete status.dataset.error;};
+    dateTrigger.addEventListener('click',()=>calendar.hidden?openCalendar():closeCalendar(true));
+    dateField.querySelector('label').addEventListener('click',e=>{e.preventDefault();dateTrigger.click();});
+    calendar.addEventListener('click',e=>{const day=e.target.closest('.calendar-days button');if(day&&!day.disabled){chooseDate(day.value);return;}const month=e.target.closest('[data-month]');if(month&&!month.disabled){shownMonth=new Date(shownMonth.getFullYear(),shownMonth.getMonth()+(month.dataset.month==='next'?1:-1),1);renderCalendar();calendar.querySelector(`[data-month="${month.dataset.month}"]`).focus();return;}const action=e.target.closest('[data-calendar-action]');if(action){chooseDate(action.dataset.calendarAction==='today'?date.min:'');}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!calendar.hidden){e.preventDefault();closeCalendar(true);}});
+    document.addEventListener('pointerdown',e=>{if(!calendar.hidden&&!dateField.contains(e.target))closeCalendar();});
+    updateTrigger();
     let kind='meeting';
-    const select=tab=>{kind=tab.dataset.kind;tabs.forEach(t=>t.setAttribute('aria-selected',String(t===tab)));date.closest('label').hidden=kind==='virtual'||kind==='desk';date.required=!date.closest('label').hidden;button.textContent=({meeting:'Request a meeting room',day:'Enquire about a day pass',virtual:'Explore virtual offices',desk:'Ask for price'})[kind];status.textContent='';delete status.dataset.error;};
+    const select=tab=>{kind=tab.dataset.kind;tabs.forEach(t=>t.setAttribute('aria-selected',String(t===tab)));dateField.hidden=kind==='virtual'||kind==='desk';closeCalendar();button.textContent=({meeting:'Request a meeting room',day:'Enquire about a day pass',virtual:'Explore virtual offices',desk:'Ask for price'})[kind];status.textContent='';delete status.dataset.error;};
     tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>select(tab));tab.addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key))return;e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;tabs[next].focus();select(tabs[next]);});});
-    finder.addEventListener('submit',e=>{e.preventDefault();delete status.dataset.error;if(!finder.reportValidity())return;const centre=finder.elements.centre.value;const day=date.value;if(date.required&&day<date.min){status.dataset.error='true';status.textContent='Choose today or a later date.';return;}
+    finder.addEventListener('submit',e=>{e.preventDefault();delete status.dataset.error;if(!finder.reportValidity())return;const centre=finder.elements.centre.value;const day=date.value;if((kind==='meeting'||kind==='day')&&(!day||day<date.min)){status.dataset.error='true';status.textContent='Choose today or a later date.';openCalendar();return;}
       if(kind==='desk'){location.assign('/contact?'+new URLSearchParams({page:'/',service:'dedicated-seat',centre,need:'Dedicated seat'}));return;}
       if(kind==='virtual'){track('checkout_click',{source_page:'/',service:'virtual-office',centre});location.assign('/virtual-office/checkout?'+new URLSearchParams({centre}));return;}
       if(kind==='day'){location.assign('/contact?'+new URLSearchParams({page:'/',service:'day-pass',centre,need:'Day pass',date:day}));return;}
