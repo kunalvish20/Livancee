@@ -8,7 +8,7 @@
     "dev:web": "vite --host 0.0.0.0",
     "build": "node scripts/build-site.mjs --config && vite build",
     "preview": "vite preview",
-    "check": "node tests/static-check.mjs && node tests/live-bridge-check.mjs && node --check server/index.js && node --check server/live.js && node --check api/index.js && node tests/booking-acknowledgement-check.mjs && node tests/seo-site-check.mjs && node tests/site-rules-check.mjs && node tests/visual-seo-regression.mjs",
+    "check": "node tests/static-check.mjs && node tests/live-bridge-check.mjs && node --check server/index.js && node --check server/live.js && node --check api/index.js && node tests/booking-acknowledgement-check.mjs && node tests/seo-site-check.mjs && node tests/site-rules-check.mjs && node tests/gallery-site-check.mjs && node tests/visual-seo-regression.mjs",
     "preview:site": "node scripts/preview-site.mjs"
   },
   "dependencies": {

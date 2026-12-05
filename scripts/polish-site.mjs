@@ -1,4 +1,45 @@
 // Presentation-only changes to generated pages. Approved page data stays in content/pages.json.
+const galleryPhotos = [
+  { file: 'gh-workspace', centre: 'delhi', title: 'Open workspace', alt: 'Open workspace at Livance Delhi centre' },
+  { file: 'gh-reception', centre: 'delhi', title: 'Reception', alt: 'Reception at Livance Delhi centre' },
+  { file: 'gh-lounge', centre: 'delhi', title: 'Lounge', alt: 'Lounge seating at Livance Delhi centre' },
+  { file: 'gh-cabin', centre: 'delhi', title: 'Private cabin', alt: 'Private cabin at Livance Delhi centre' },
+  { file: 'gh-huddle-room', centre: 'delhi', title: 'Huddle room', alt: 'Huddle room at Livance Delhi centre' },
+  { file: 'gh-boardroom', centre: 'delhi', title: 'Boardroom', alt: 'Boardroom at Livance Delhi centre' },
+  { file: 'gh-pantry', centre: 'delhi', title: 'Pantry', alt: 'Pantry at Livance Delhi centre' },
+  { file: 'cc-open-desks', centre: 'gurgaon', title: 'Open desks', alt: 'Open desks at Livance Gurgaon centre' },
+  { file: 'cc-cabin', centre: 'gurgaon', title: 'Private cabin', alt: 'Private cabin at Livance Gurgaon centre' },
+  { file: 'cc-meeting-room-a', centre: 'gurgaon', title: 'Meeting room', alt: 'Meeting room at Livance Gurgaon centre' },
+  { file: 'cc-meeting-room-b', centre: 'gurgaon', title: 'Meeting room by the windows', alt: 'Meeting room by the windows at Livance Gurgaon centre' },
+];
+
+function visibleGalleryPhotos(centre, preview, settings) {
+  if (!preview && !settings.approvedPhotos) return [];
+  return galleryPhotos.filter(photo => photo.centre === centre && (preview || settings.approvedPhotoFiles.includes(`${photo.file}.webp`)));
+}
+
+function galleryCard(photo) {
+  return `<figure class="gallery-card"><img src="/site/${photo.file}.webp" alt="${photo.alt}" width="800" height="560" loading="lazy" decoding="async"><figcaption>${photo.title}</figcaption></figure>`;
+}
+
+function polishGallery(html, preview, settings) {
+  return html.replace(/<section class="content-section [^"]*" data-section="(Delhi centre, near Ghitorni metro|Gurgaon centre, on NH-8)">[\s\S]*?<\/section>/g, section => {
+    const centre = section.includes('data-section="Delhi') ? 'delhi' : 'gurgaon';
+    const cards = visibleGalleryPhotos(centre, preview, settings);
+    if (!cards.length) return section;
+    section = section.replace(/<div class="photo-grid">[\s\S]*?<\/div>/, '').replace(/<p class="gallery-pending">[\s\S]*?<\/p>/, '');
+    return section.replace('data-section=', `id="${centre}-centre" data-section=`).replace(/<\/div><\/div><\/section>$/, `<div class="gallery-grid">${cards.map(galleryCard).join('')}</div></div></div></section>`);
+  });
+}
+
+function polishExplorePhotos(html, centre, preview, settings) {
+  const cards = visibleGalleryPhotos(centre, preview, settings).slice(0, 3);
+  if (!cards.length) return html;
+  const city = centre === 'delhi' ? 'Delhi' : 'Gurgaon';
+  const section = `<section id="explore-photos" class="content-section explore-photos" aria-labelledby="explore-photos-title"><div class="wrap"><div class="explore-photos-head"><div><p class="eyebrow">A CLOSER LOOK</p><h2 id="explore-photos-title">Explore more</h2><p>See inside our ${city} centre.</p></div><a class="btn btn-ghost" href="/gallery#${centre}-centre">See more photos <span aria-hidden="true">↗</span></a></div><div class="explore-gallery-grid">${cards.map(galleryCard).join('')}</div></div></section>`;
+  return html.replace(/<section class="content-section"><div class="wrap"><h2>Explore more<\/h2>[\s\S]*?<\/div><\/section>/, section);
+}
+
 const bookingFinder = `<form class="booking-finder" data-booking-finder aria-label="Find a workspace" action="/book" method="get">
   <div class="booking-tabs" role="tablist" aria-label="Workspace type">
     <button type="button" role="tab" aria-selected="true" data-kind="meeting">Meeting room</button>
@@ -37,9 +78,11 @@ function polishProcess(section) {
   return section.replace(/<p>(Our team usually replies[\s\S]*?)<\/p>/, '<p class="process-note">$1</p>');
 }
 
-export function polishPage(html, page) {
+export function polishPage(html, page, preview = false, settings = {}) {
   html = html.replace('<script type="application/ld+json">', '<link rel="stylesheet" href="/site/select.css"><script type="application/ld+json">');
   html = html.replace('<div class="hdr-actions">', '<div class="hdr-actions"><a class="member-link" href="/user-login">Member login</a>');
+  if (page.path === '/gallery') html = polishGallery(html, preview, settings);
+  if (page.path === '/locations/nh-8' || page.path === '/locations/ghitorni') html = polishExplorePhotos(html, page.centre, preview, settings);
   if (page.path !== '/') return html;
   html = html.replace('</head>', '<link rel="stylesheet" href="/site/homepage.css"></head>');
   // Scope the new layouts to sections below the hero. Keep approved text and links.
