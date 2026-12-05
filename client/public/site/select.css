@@ -1,0 +1,128 @@
+/* One select treatment for generated pages, member screens, and admin screens. */
+select:not([multiple]):not([size]) {
+  appearance: none;
+  -webkit-appearance: none;
+  min-width: 0;
+  min-height: 50px;
+  padding: 11px 48px 11px 16px;
+  /* Several compact admin filters have inline padding; keep room for the arrow. */
+  padding-right: 48px !important;
+  border: 1px solid var(--line-2, #cbd5e3);
+  border-radius: 11px;
+  background-color: var(--surface, #fff);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28' fill='none'%3E%3Crect width='28' height='28' rx='8' fill='%23FFF2E9'/%3E%3Cpath d='m9.5 12 4.5 4.5 4.5-4.5' stroke='%23C85C22' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 11px center;
+  background-size: 28px 28px;
+  color: var(--ink, #14213d);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.35;
+  box-shadow: 0 1px 3px rgba(20, 33, 61, .06);
+  cursor: pointer;
+  transition: border-color .18s, box-shadow .18s, background-color .18s;
+}
+
+select:not([multiple]):not([size]):hover:not(:disabled) {
+  border-color: var(--orange, #e5692e);
+  box-shadow: 0 3px 10px rgba(20, 33, 61, .08);
+}
+
+select:not([multiple]):not([size]):focus {
+  border-color: var(--orange, #e5692e);
+  outline: none;
+  box-shadow: 0 0 0 4px var(--orange-tint, rgba(229, 105, 46, .14));
+}
+
+select:not([multiple]):not([size]):focus-visible {
+  outline: 2px solid var(--orange, #e5692e);
+  outline-offset: 2px;
+}
+
+select:not([multiple]):not([size]):required:invalid {
+  color: var(--muted, #667189);
+}
+
+.field.invalid select:not([multiple]):not([size]) {
+  border-color: var(--red, #b42318);
+}
+
+.field.invalid select:not([multiple]):not([size]):focus {
+  box-shadow: 0 0 0 4px var(--red-tint, rgba(180, 35, 24, .12));
+}
+
+select:not([multiple]):not([size]):disabled {
+  color: var(--soft, #8a91a3);
+  background-color: var(--surface-2, #f3f5f8);
+  opacity: .7;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+select:not([multiple]):not([size]) option,
+select:not([multiple]):not([size]) optgroup {
+  background: var(--surface, #fff);
+  color: var(--ink, #14213d);
+}
+
+.finder .field select:not([multiple]):not([size]) {
+  min-height: 54px;
+  padding-left: 17px;
+  padding-right: 48px !important;
+  background-position: right 15px center;
+}
+
+.booking-fields select:not([multiple]):not([size]),
+.booking-fields input,
+.booking-fields .btn {
+  height: 52px;
+}
+
+/* Keep the platform picker on touch devices. Desktop engines with customizable
+   selects get the same surface, spacing, and active state inside the menu. */
+@media (min-width: 641px) and (pointer: fine) {
+  @supports (appearance: base-select) {
+    select:not([multiple]):not([size]),
+    select:not([multiple]):not([size])::picker(select) {
+      appearance: base-select;
+    }
+
+    select:not([multiple]):not([size])::picker-icon {
+      display: none;
+    }
+
+    select:not([multiple]):not([size]):open::picker(select) {
+      max-height: min(320px, 50vh);
+      overflow-y: auto;
+      padding: 6px;
+      border: 1px solid var(--line-2, #cbd5e3);
+      border-radius: 12px;
+      background: var(--surface, #fff);
+      box-shadow: 0 18px 42px rgba(20, 33, 61, .17);
+    }
+
+    select:not([multiple]):not([size]) option {
+      min-height: 42px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-weight: 500;
+    }
+
+    select:not([multiple]):not([size]) option:hover,
+    select:not([multiple]):not([size]) option:focus-visible {
+      background: var(--orange-tint, #fff2e9);
+      color: var(--ink, #14213d);
+    }
+
+    select:not([multiple]):not([size]) option:checked {
+      background: var(--orange-tint, #fff2e9);
+      color: var(--ink, #14213d);
+      font-weight: 700;
+    }
+
+    select:not([multiple]):not([size]) option:disabled {
+      color: var(--muted, #8a91a3);
+      cursor: not-allowed;
+    }
+  }
+}

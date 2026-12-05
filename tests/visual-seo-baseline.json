@@ -1,0 +1,1366 @@
+{
+  "approvedContent": "7e3a126d184f49325eb0c6852486437fec970bdcd90863105c86235ef222dce0",
+  "settings": "eabbfdae10dda22ea3f0d2ebb794f869c0c61e7bb2f779e8de1b2bdf19407079",
+  "routes": {
+    "version": 2,
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "redirects": [
+      {
+        "source": "/:path*",
+        "has": [
+          {
+            "type": "host",
+            "value": "www.livance.co.in"
+          }
+        ],
+        "destination": "https://livance.co.in/:path*",
+        "statusCode": 301
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/api/:path*",
+        "destination": "/api/index.js?__route=:path*"
+      },
+      {
+        "source": "/virtual-office/company-registration",
+        "destination": "/site-pages/virtual-office--company-registration.html"
+      },
+      {
+        "source": "/locations/nh-8",
+        "destination": "/site-pages/locations--nh-8.html"
+      },
+      {
+        "source": "/locations/ghitorni",
+        "destination": "/site-pages/locations--ghitorni.html"
+      },
+      {
+        "source": "/dedicated-seats",
+        "destination": "/site-pages/dedicated-seats.html"
+      },
+      {
+        "source": "/virtual-office",
+        "destination": "/site-pages/virtual-office.html"
+      },
+      {
+        "source": "/virtual-office/gst-registration",
+        "destination": "/site-pages/virtual-office--gst-registration.html"
+      },
+      {
+        "source": "/contact",
+        "destination": "/site-pages/contact.html"
+      },
+      {
+        "source": "/workspaces",
+        "destination": "/site-pages/workspaces.html"
+      },
+      {
+        "source": "/locations",
+        "destination": "/site-pages/locations.html"
+      },
+      {
+        "source": "/meeting-rooms",
+        "destination": "/site-pages/meeting-rooms.html"
+      },
+      {
+        "source": "/day-pass",
+        "destination": "/site-pages/day-pass.html"
+      },
+      {
+        "source": "/gallery",
+        "destination": "/site-pages/gallery.html"
+      },
+      {
+        "source": "/privacy-policy",
+        "destination": "/site-pages/privacy-policy.html"
+      },
+      {
+        "source": "/terms",
+        "destination": "/site-pages/terms.html"
+      },
+      {
+        "source": "/refund-policy",
+        "destination": "/site-pages/refund-policy.html"
+      },
+      {
+        "source": "/private-cabins",
+        "destination": "/site-pages/private-cabins.html"
+      },
+      {
+        "source": "/virtual-office/gurgaon",
+        "destination": "/site-pages/virtual-office--gurgaon.html"
+      },
+      {
+        "source": "/virtual-office/delhi",
+        "destination": "/site-pages/virtual-office--delhi.html"
+      },
+      {
+        "source": "/virtual-office/business-address",
+        "destination": "/site-pages/virtual-office--business-address.html"
+      },
+      {
+        "source": "/hot-desks",
+        "destination": "/site-pages/hot-desks.html"
+      },
+      {
+        "source": "/managed-office",
+        "destination": "/site-pages/managed-office.html"
+      },
+      {
+        "source": "/about",
+        "destination": "/site-pages/about.html"
+      },
+      {
+        "source": "/testimonials",
+        "destination": "/site-pages/testimonials.html"
+      },
+      {
+        "source": "/landing",
+        "destination": "/site-pages/virtual-office.html"
+      },
+      {
+        "source": "/hot-desk",
+        "destination": "/site-pages/workspaces.html"
+      },
+      {
+        "source": "/dedicated-desk",
+        "destination": "/site-pages/dedicated-seats.html"
+      },
+      {
+        "source": "/locations/cyber-city-gurugram",
+        "destination": "/site-pages/locations--nh-8.html"
+      },
+      {
+        "source": "/locations/ghitorni-delhi",
+        "destination": "/site-pages/locations--ghitorni.html"
+      },
+      {
+        "source": "/virtual-office/checkout",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/book",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/user-login",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/login",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/dashboard",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/admin",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/checkout",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/checkout-vo",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/proposal",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/success",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/blog",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/case-studies",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/post",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/admin/:path*",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/dashboard/:path*",
+        "destination": "/portal.html"
+      },
+      {
+        "source": "/success/:path*",
+        "destination": "/portal.html"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "path": "/",
+      "h1": [
+        "Workspace and virtual offices in Delhi and Gurgaon"
+      ],
+      "h2": [
+        "What do you need?",
+        "Virtual office plans",
+        "Workspace options",
+        "Our two centres",
+        "How it works",
+        "What customers tell us",
+        "Questions people ask",
+        "Tell us what you need",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Coworking &amp; Virtual Office in Delhi and Gurgaon | Livance",
+      "description": "Livance gives you a professional workspace in Delhi NCR without setting up your own office. Dedicated seats, cabins and virtual offices in Delhi and Gurgaon.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/",
+      "og": [
+        "Livance: coworking and virtual offices in Delhi and Gurgaon. Two centres, clear terms.",
+        "Livance gives you a professional workspace in Delhi NCR without setting up your own office. Dedicated seats, cabins and virtual offices in Delhi and Gurgaon.",
+        "https://livance.co.in/",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2F",
+        "/contact?page=%2F&amp;need=Site+visit",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/checkout",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/virtual-office/company-registration",
+      "h1": [
+        "Virtual office for company registration in Delhi and Gurgaon"
+      ],
+      "h2": [
+        "What you get",
+        "Price and terms, in plain words",
+        "What a virtual office does not include",
+        "Choose your address",
+        "How it works",
+        "Not sure this is the right plan?",
+        "Questions founders ask us",
+        "Get your company&#39;s registered office address today",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Virtual Office for Company Registration in Delhi &amp; Gurgaon",
+      "description": "Registered office address for your company in Delhi or Gurgaon. Rent agreement, NOC and utility bill. ₹15,000 a year + GST, no deposit, 1 year paid upfront.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/virtual-office/company-registration",
+      "og": [
+        "Virtual office for company registration in Delhi and Gurgaon",
+        "Registered office address for your company in Delhi or Gurgaon. Rent agreement, NOC and utility bill. ₹15,000 a year + GST, no deposit, 1 year paid upfront.",
+        "https://livance.co.in/virtual-office/company-registration",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Virtual Office\",\"item\":\"https://livance.co.in/virtual-office\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Company Registration\",\"item\":\"https://livance.co.in/virtual-office/company-registration\"}]},{\"@type\":\"Service\",\"name\":\"Virtual office for company registration in Delhi and Gurgaon\",\"url\":\"https://livance.co.in/virtual-office/company-registration\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fvirtual-office%2Fcompany-registration&amp;service=virtual-office-company-registration",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/checkout?plan=company",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/locations/nh-8",
+      "h1": [
+        "Coworking space in Gurgaon, on NH-8"
+      ],
+      "h2": [
+        "Where to find us",
+        "Workspace at this centre",
+        "Lock-in and deposit, in plain words",
+        "Virtual office at this address",
+        "What customers tell us",
+        "How to get started",
+        "Questions people ask about the Gurgaon centre",
+        "Come and see the Gurgaon centre",
+        "Explore more",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Coworking Space in Gurgaon on NH-8 | Livance Coworking",
+      "description": "Livance coworking on NH-8, Gurgaon: dedicated seats, private cabins, meeting rooms, day passes and virtual office. Open Mon to Sat, 9am to 8pm.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/locations/nh-8",
+      "og": [
+        "Coworking space in Gurgaon, on NH-8",
+        "Livance coworking on NH-8, Gurgaon: dedicated seats, private cabins, meeting rooms, day passes and virtual office. Open Mon to Sat, 9am to 8pm.",
+        "https://livance.co.in/locations/nh-8",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Locations\",\"item\":\"https://livance.co.in/locations\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Gurgaon (NH-8)\",\"item\":\"https://livance.co.in/locations/nh-8\"}]},{\"@type\":\"Service\",\"name\":\"Coworking space in Gurgaon, on NH-8\",\"url\":\"https://livance.co.in/locations/nh-8\",\"areaServed\":\"Gurgaon (NH-8)\",\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"},\"availableChannel\":{\"@type\":\"ServiceChannel\",\"serviceLocation\":{\"@type\":\"Place\",\"name\":\"Gurgaon (NH-8)\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"First Floor, Livance, Enkay Tower A, Plot No. B & B1, NH-8, Vanijya Nikunj, Phase V, Gurugram, Haryana 122016\",\"addressCountry\":\"IN\"}}}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Flocations%2Fnh-8&amp;service=workspace&amp;centre=gurgaon",
+        "/contact?page=%2Flocations%2Fnh-8&amp;service=workspace&amp;centre=gurgaon&amp;need=Site+visit",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/locations/ghitorni",
+      "h1": [
+        "Coworking space in Delhi, near Ghitorni metro"
+      ],
+      "h2": [
+        "Where to find us",
+        "Workspace at this centre",
+        "Lock-in and deposit, in plain words",
+        "Virtual office at this address",
+        "What customers tell us",
+        "How to get started",
+        "Questions people ask about the Delhi centre",
+        "Come and see the Delhi centre",
+        "Explore more",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Coworking Space in Delhi near Ghitorni Metro | Livance",
+      "description": "Livance coworking near Ghitorni metro, Delhi. 6,000 sq ft of dedicated seats, private cabins, meeting rooms and day passes. Open Mon to Sat, 8am to 8pm.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/locations/ghitorni",
+      "og": [
+        "Livance Delhi centre, near Ghitorni metro. 6,000 sq ft of workspace, Monday to Saturday, 8 am to 8 pm.",
+        "Livance coworking near Ghitorni metro, Delhi. 6,000 sq ft of dedicated seats, private cabins, meeting rooms and day passes. Open Mon to Sat, 8am to 8pm.",
+        "https://livance.co.in/locations/ghitorni",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Locations\",\"item\":\"https://livance.co.in/locations\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Delhi (Ghitorni)\",\"item\":\"https://livance.co.in/locations/ghitorni\"}]},{\"@type\":\"Service\",\"name\":\"Coworking space in Delhi, near Ghitorni metro\",\"url\":\"https://livance.co.in/locations/ghitorni\",\"areaServed\":\"Delhi (Ghitorni)\",\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"},\"availableChannel\":{\"@type\":\"ServiceChannel\",\"serviceLocation\":{\"@type\":\"Place\",\"name\":\"Delhi (Ghitorni)\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"3rd Floor, H No. 170, Khasra No. 393, 100 Feet Road, Ghitorni, New Delhi, Delhi 110030\",\"addressCountry\":\"IN\"}}}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Flocations%2Fghitorni&amp;service=workspace&amp;centre=delhi",
+        "/contact?page=%2Flocations%2Fghitorni&amp;service=workspace&amp;centre=delhi&amp;need=Site+visit",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/dedicated-seats",
+      "h1": [
+        "Dedicated seats for individuals and teams"
+      ],
+      "h2": [
+        "What&#39;s included in the seat price",
+        "The two centres side by side",
+        "What you&#39;ll pay upfront",
+        "For teams of 5 to 100",
+        "Lock-in and deposit, in plain words",
+        "How to get started",
+        "What customers tell us",
+        "Questions about dedicated seats",
+        "See your seats before you decide",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Dedicated Desks for Teams in Delhi &amp; Gurgaon | Livance",
+      "description": "Your own desk at Livance Delhi or Gurgaon, for 1 to 100 people. Internet, power backup, housekeeping and pantry included. 12-month minimum term.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/dedicated-seats",
+      "og": [
+        "Dedicated seats at Livance, Delhi and Gurgaon. Your own desk, everything included, for teams of 5 to 100.",
+        "Your own desk at Livance Delhi or Gurgaon, for 1 to 100 people. Internet, power backup, housekeeping and pantry included. 12-month minimum term.",
+        "https://livance.co.in/dedicated-seats",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Workspaces\",\"item\":\"https://livance.co.in/workspaces\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Dedicated Seats\",\"item\":\"https://livance.co.in/dedicated-seats\"}]},{\"@type\":\"Service\",\"name\":\"Dedicated seats for individuals and teams\",\"url\":\"https://livance.co.in/dedicated-seats\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fdedicated-seats&amp;service=dedicated-seat",
+        "/contact?page=%2Fdedicated-seats&amp;service=dedicated-seat&amp;need=Site+visit",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/virtual-office",
+      "h1": [
+        "Virtual office in Delhi and Gurgaon"
+      ],
+      "h2": [
+        "Choose your plan",
+        "Which one do I need?",
+        "What every Livance virtual office includes",
+        "What a virtual office does not include",
+        "Choose your address",
+        "How it works",
+        "Questions about virtual offices",
+        "Get your business address today",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Virtual Office in Delhi &amp; Gurgaon: Plans | Livance",
+      "description": "A Livance address in Delhi or Gurgaon for company registration, GST registration or business mail. From ₹12,000 a year, paid yearly, no deposit or lock-in.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/virtual-office",
+      "og": [
+        "Livance virtual office plans: a real address in Delhi or Gurgaon for registration or business mail.",
+        "A Livance address in Delhi or Gurgaon for company registration, GST registration or business mail. From ₹12,000 a year, paid yearly, no deposit or lock-in.",
+        "https://livance.co.in/virtual-office",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Virtual Office\",\"item\":\"https://livance.co.in/virtual-office\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fvirtual-office&amp;service=virtual-office",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/checkout",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/virtual-office/gst-registration",
+      "h1": [
+        "Virtual office for GST registration in Delhi and Gurgaon"
+      ],
+      "h2": [
+        "Who this is for",
+        "What you get",
+        "Price and terms",
+        "If a GST officer visits",
+        "What a virtual office does not include",
+        "Choose your address",
+        "How it works",
+        "Registering a company too?",
+        "Questions about GST registration addresses",
+        "Get your GST registration address today",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Virtual Office for GST Registration in Delhi &amp; Gurgaon",
+      "description": "Get a place of business address for GST in Delhi or Gurgaon. Rent agreement, NOC and utility bill, plus support if an officer visits. 1 year, no deposit.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/virtual-office/gst-registration",
+      "og": [
+        "A GST registration address in Delhi or Gurgaon, with the documents and support to use it.",
+        "Get a place of business address for GST in Delhi or Gurgaon. Rent agreement, NOC and utility bill, plus support if an officer visits. 1 year, no deposit.",
+        "https://livance.co.in/virtual-office/gst-registration",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Virtual Office\",\"item\":\"https://livance.co.in/virtual-office\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"GST Registration\",\"item\":\"https://livance.co.in/virtual-office/gst-registration\"}]},{\"@type\":\"Service\",\"name\":\"Virtual office for GST registration in Delhi and Gurgaon\",\"url\":\"https://livance.co.in/virtual-office/gst-registration\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fvirtual-office%2Fgst-registration&amp;service=virtual-office-gst-registration",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/checkout?plan=gst",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/contact",
+      "h1": [
+        "Contact Livance"
+      ],
+      "h2": [
+        "Send an enquiry",
+        "Our centres",
+        "What happens after you enquire",
+        "Looking for something specific?"
+      ],
+      "h3": [],
+      "title": "Contact Livance: Delhi &amp; Gurgaon Coworking Centres",
+      "description": "Enquire about a virtual office, dedicated seats or a site visit. Call our Delhi or Gurgaon centre. We usually reply within 30 minutes in working hours.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/contact",
+      "og": [
+        "Contact Livance in Delhi or Gurgaon. We usually reply within 30 minutes in working hours.",
+        "Enquire about a virtual office, dedicated seats or a site visit. Call our Delhi or Gurgaon centre. We usually reply within 30 minutes in working hours.",
+        "https://livance.co.in/contact",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contact\",\"item\":\"https://livance.co.in/contact\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fcontact",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/workspaces",
+      "h1": [
+        "Workspace options at Livance"
+      ],
+      "h2": [
+        "Compare at a glance",
+        "Which one fits you?",
+        "The terms, in plain words",
+        "Two centres",
+        "How to get started",
+        "Questions about workspaces",
+        "Find the right space for your team",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Office Space Options in Delhi and Gurgaon | Livance",
+      "description": "Compare dedicated seats, private cabins, hot desks, managed offices, day passes and meeting rooms at Livance Delhi and Gurgaon. Price, term and deposit.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/workspaces",
+      "og": [
+        "Every way to work at Livance, compared: price, minimum term and deposit side by side.",
+        "Compare dedicated seats, private cabins, hot desks, managed offices, day passes and meeting rooms at Livance Delhi and Gurgaon. Price, term and deposit.",
+        "https://livance.co.in/workspaces",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Workspaces\",\"item\":\"https://livance.co.in/workspaces\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fworkspaces",
+        "/contact?page=%2Fworkspaces&amp;need=Site+visit",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/locations",
+      "h1": [
+        "Our centres in Delhi and Gurgaon"
+      ],
+      "h2": [
+        "Delhi centre, near Ghitorni metro station",
+        "Gurgaon centre, on NH-8",
+        "Side by side",
+        "Visit before you decide",
+        "Not sure which centre suits you?",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Livance Centres in Delhi and Gurgaon | Coworking Spaces",
+      "description": "Two Livance coworking centres: Delhi near Ghitorni metro (6,000 sq ft) and Gurgaon on NH-8 (3,000 sq ft). Addresses, hours and how to book a visit.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/locations",
+      "og": [
+        "Livance centres in Delhi and Gurgaon, side by side.",
+        "Two Livance coworking centres: Delhi near Ghitorni metro (6,000 sq ft) and Gurgaon on NH-8 (3,000 sq ft). Addresses, hours and how to book a visit.",
+        "https://livance.co.in/locations",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Locations\",\"item\":\"https://livance.co.in/locations\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Flocations",
+        "/contact?page=%2Flocations&amp;need=Site+visit",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/meeting-rooms",
+      "h1": [
+        "Meeting rooms by the hour in Delhi and Gurgaon"
+      ],
+      "h2": [
+        "How the price works",
+        "Rooms at each centre",
+        "Already a member?",
+        "How to book",
+        "Questions about meeting rooms",
+        "Book a room for your next meeting",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Meeting Rooms by the Hour in Delhi &amp; Gurgaon | Livance",
+      "description": "Book a meeting room at Livance Delhi or Gurgaon for ₹100 per hour per seat. For client meetings, interviews and team sessions. Open Monday to Saturday.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/meeting-rooms",
+      "og": [
+        "Meeting rooms at Livance Delhi and Gurgaon, booked by the hour.",
+        "Book a meeting room at Livance Delhi or Gurgaon for ₹100 per hour per seat. For client meetings, interviews and team sessions. Open Monday to Saturday.",
+        "https://livance.co.in/meeting-rooms",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Workspaces\",\"item\":\"https://livance.co.in/workspaces\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Meeting Rooms\",\"item\":\"https://livance.co.in/meeting-rooms\"}]},{\"@type\":\"Service\",\"name\":\"Meeting rooms by the hour in Delhi and Gurgaon\",\"url\":\"https://livance.co.in/meeting-rooms\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fmeeting-rooms&amp;service=meeting-room",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/day-pass",
+      "h1": [
+        "Coworking day pass in Delhi and Gurgaon"
+      ],
+      "h2": [
+        "What&#39;s included",
+        "Try before you commit",
+        "Where",
+        "How to book",
+        "Questions about the day pass",
+        "Book a desk for the day",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Coworking Day Pass in Delhi &amp; Gurgaon: ₹500 | Livance",
+      "description": "A desk for one full day at Livance Delhi or Gurgaon for ₹500, with no commitment. Try the space before your team takes seats. Open Monday to Saturday.",
+      "robots": "index, follow",
+      "canonical": "https://livance.co.in/day-pass",
+      "og": [
+        "A desk for a day at Livance, ₹500, no commitment.",
+        "A desk for one full day at Livance Delhi or Gurgaon for ₹500, with no commitment. Try the space before your team takes seats. Open Monday to Saturday.",
+        "https://livance.co.in/day-pass",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Workspaces\",\"item\":\"https://livance.co.in/workspaces\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Day Pass\",\"item\":\"https://livance.co.in/day-pass\"}]},{\"@type\":\"Service\",\"name\":\"Coworking day pass in Delhi and Gurgaon\",\"url\":\"https://livance.co.in/day-pass\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fday-pass&amp;service=day-pass",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/gallery",
+      "h1": [
+        "Inside our Delhi and Gurgaon centres"
+      ],
+      "h2": [
+        "Delhi centre, near Ghitorni metro",
+        "Gurgaon centre, on NH-8",
+        "Photos only go so far",
+        "Send an enquiry"
+      ],
+      "h3": [],
+      "title": "Photos of Livance Coworking Centres, Delhi and Gurgaon",
+      "description": "See inside Livance Delhi and Gurgaon: open desks, private cabins, meeting rooms and pantry. Real photos of both centres. Book a site visit to see more.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/gallery",
+      "og": [
+        "Real photos of Livance Delhi and Gurgaon.",
+        "See inside Livance Delhi and Gurgaon: open desks, private cabins, meeting rooms and pantry. Real photos of both centres. Book a site visit to see more.",
+        "https://livance.co.in/gallery",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Gallery\",\"item\":\"https://livance.co.in/gallery\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fgallery&amp;service=workspace",
+        "/contact?page=%2Fgallery&amp;service=workspace&amp;need=Site+visit",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/privacy-policy",
+      "h1": [
+        "Privacy policy"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Privacy Policy | Livance Coworking, Delhi &amp; Gurgaon",
+      "description": "How Livance collects, uses and protects your personal details when you enquire, sign up for a virtual office or workspace, or pay online on our website.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/privacy-policy",
+      "og": [
+        "Privacy policy",
+        "How Livance collects, uses and protects your personal details when you enquire, sign up for a virtual office or workspace, or pay online on our website.",
+        "https://livance.co.in/privacy-policy",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\",\"item\":\"https://livance.co.in/privacy-policy\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fprivacy-policy",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/terms",
+      "h1": [
+        "Terms and conditions"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Terms and Conditions | Livance Coworking, Delhi &amp; Gurgaon",
+      "description": "The terms for using Livance virtual offices, dedicated seats, managed offices, meeting rooms and day passes in Delhi and Gurgaon, and this website.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/terms",
+      "og": [
+        "Terms and conditions",
+        "The terms for using Livance virtual offices, dedicated seats, managed offices, meeting rooms and day passes in Delhi and Gurgaon, and this website.",
+        "https://livance.co.in/terms",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Terms\",\"item\":\"https://livance.co.in/terms\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fterms",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/refund-policy",
+      "h1": [
+        "Refund and cancellation policy"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Refund and Cancellation Policy | Livance Coworking",
+      "description": "How refunds and cancellations work at Livance for meeting rooms, day passes and virtual offices, including the 24-hour window and how to make a claim.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/refund-policy",
+      "og": [
+        "Refund and cancellation policy",
+        "How refunds and cancellations work at Livance for meeting rooms, day passes and virtual offices, including the 24-hour window and how to make a claim.",
+        "https://livance.co.in/refund-policy",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Refund Policy\",\"item\":\"https://livance.co.in/refund-policy\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Frefund-policy",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/private-cabins",
+      "h1": [
+        "Private cabins and team offices in Delhi and Gurgaon"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Private Cabins and Team Offices in Delhi &amp; Gurgaon | Livance",
+      "description": "A private cabin for your leadership and dedicated seats for your team, at Livance Delhi or Gurgaon. A cabin is billed as 5 seats. 12-month minimum term.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/private-cabins",
+      "og": [
+        "A closed cabin for your leaders, open seats for your team. Livance Delhi and Gurgaon.",
+        "A private cabin for your leadership and dedicated seats for your team, at Livance Delhi or Gurgaon. A cabin is billed as 5 seats. 12-month minimum term.",
+        "https://livance.co.in/private-cabins",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Workspaces\",\"item\":\"https://livance.co.in/workspaces\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Private Cabins\",\"item\":\"https://livance.co.in/private-cabins\"}]},{\"@type\":\"Service\",\"name\":\"Private cabins and team offices in Delhi and Gurgaon\",\"url\":\"https://livance.co.in/private-cabins\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fprivate-cabins&amp;service=private-cabin",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/virtual-office/gurgaon",
+      "h1": [
+        "Virtual office in Gurgaon, on NH-8"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Virtual Office in Gurgaon on NH-8, Haryana | Livance",
+      "description": "A Livance address in Enkay Tower A on NH-8, Gurgaon, for company registration, GST registration or business mail. One year upfront, no lock-in, no deposit.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/virtual-office/gurgaon",
+      "og": [
+        "A Haryana business address on NH-8, Gurgaon, from Livance.",
+        "A Livance address in Enkay Tower A on NH-8, Gurgaon, for company registration, GST registration or business mail. One year upfront, no lock-in, no deposit.",
+        "https://livance.co.in/virtual-office/gurgaon",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Virtual Office\",\"item\":\"https://livance.co.in/virtual-office\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Gurgaon\",\"item\":\"https://livance.co.in/virtual-office/gurgaon\"}]},{\"@type\":\"Service\",\"name\":\"Virtual office in Gurgaon, on NH-8\",\"url\":\"https://livance.co.in/virtual-office/gurgaon\",\"areaServed\":\"Gurgaon (NH-8)\",\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fvirtual-office%2Fgurgaon&amp;service=virtual-office&amp;centre=gurgaon",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/virtual-office/delhi",
+      "h1": [
+        "Virtual office in Delhi, near Ghitorni metro"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Virtual Office in Delhi near Ghitorni Metro | Livance",
+      "description": "A Livance address in Ghitorni, New Delhi, near the metro, for company registration, GST registration or business mail. One year upfront, no lock-in or deposit.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/virtual-office/delhi",
+      "og": [
+        "A New Delhi business address near Ghitorni metro, from Livance.",
+        "A Livance address in Ghitorni, New Delhi, near the metro, for company registration, GST registration or business mail. One year upfront, no lock-in or deposit.",
+        "https://livance.co.in/virtual-office/delhi",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Virtual Office\",\"item\":\"https://livance.co.in/virtual-office\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Delhi\",\"item\":\"https://livance.co.in/virtual-office/delhi\"}]},{\"@type\":\"Service\",\"name\":\"Virtual office in Delhi, near Ghitorni metro\",\"url\":\"https://livance.co.in/virtual-office/delhi\",\"areaServed\":\"Delhi (Ghitorni)\",\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fvirtual-office%2Fdelhi&amp;service=virtual-office&amp;centre=delhi",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/virtual-office/business-address",
+      "h1": [
+        "Business and mailing address in Delhi and Gurgaon"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Business &amp; Mailing Address in Delhi &amp; Gurgaon | Livance",
+      "description": "A professional business address at Livance Delhi or Gurgaon for your cards, website and post, with mail and courier handling. ₹12,000 a year, paid upfront.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/virtual-office/business-address",
+      "og": [
+        "A business address with mail handling, at Livance Delhi or Gurgaon.",
+        "A professional business address at Livance Delhi or Gurgaon for your cards, website and post, with mail and courier handling. ₹12,000 a year, paid upfront.",
+        "https://livance.co.in/virtual-office/business-address",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Virtual Office\",\"item\":\"https://livance.co.in/virtual-office\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Business Address\",\"item\":\"https://livance.co.in/virtual-office/business-address\"}]},{\"@type\":\"Service\",\"name\":\"Business and mailing address in Delhi and Gurgaon\",\"url\":\"https://livance.co.in/virtual-office/business-address\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fvirtual-office%2Fbusiness-address&amp;service=business-address",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/hot-desks",
+      "h1": [
+        "Monthly hot desks in Delhi and Gurgaon"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Monthly Hot Desks in Delhi &amp; Gurgaon | Livance Coworking",
+      "description": "A monthly hot desk at Livance Delhi or Gurgaon for freelancers, consultants and remote workers. Work from a proper space every month. Ask for price.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/hot-desks",
+      "og": [
+        "Monthly hot desks at Livance Delhi and Gurgaon.",
+        "A monthly hot desk at Livance Delhi or Gurgaon for freelancers, consultants and remote workers. Work from a proper space every month. Ask for price.",
+        "https://livance.co.in/hot-desks",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Workspaces\",\"item\":\"https://livance.co.in/workspaces\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Hot Desks\",\"item\":\"https://livance.co.in/hot-desks\"}]},{\"@type\":\"Service\",\"name\":\"Monthly hot desks in Delhi and Gurgaon\",\"url\":\"https://livance.co.in/hot-desks\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fhot-desks&amp;service=hot-desk",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/managed-office",
+      "h1": [
+        "Managed office: your own office, run by Livance"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "Managed Office Space in Delhi and Gurgaon | Livance",
+      "description": "A private office for your company that Livance sets up and runs for you in Delhi or Gurgaon, so your team walks in and works. Tell us your team size to start.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/managed-office",
+      "og": [
+        "Your own private office, set up and run by Livance.",
+        "A private office for your company that Livance sets up and runs for you in Delhi or Gurgaon, so your team walks in and works. Tell us your team size to start.",
+        "https://livance.co.in/managed-office",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Workspaces\",\"item\":\"https://livance.co.in/workspaces\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Managed Office\",\"item\":\"https://livance.co.in/managed-office\"}]},{\"@type\":\"Service\",\"name\":\"Managed office: your own office, run by Livance\",\"url\":\"https://livance.co.in/managed-office\",\"areaServed\":[\"Delhi\",\"Gurgaon\"],\"provider\":{\"@type\":\"Organization\",\"name\":\"Livance\"}}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fmanaged-office&amp;service=managed-office",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/about",
+      "h1": [
+        "About Livance"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "About Livance | Coworking Centres in Delhi and Gurgaon",
+      "description": "Livance runs coworking centres in Delhi and Gurgaon, with dedicated seats, private cabins and virtual offices. Meet the company behind the space you work in.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/about",
+      "og": [
+        "Livance: coworking centres in Delhi and Gurgaon.",
+        "Livance runs coworking centres in Delhi and Gurgaon, with dedicated seats, private cabins and virtual offices. Meet the company behind the space you work in.",
+        "https://livance.co.in/about",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"About\",\"item\":\"https://livance.co.in/about\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Fabout",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    },
+    {
+      "path": "/testimonials",
+      "h1": [
+        "What our customers say"
+      ],
+      "h2": [],
+      "h3": [],
+      "title": "What Customers Say About Livance Coworking, Delhi &amp; Gurgaon",
+      "description": "Written testimonials from Livance customers using dedicated seats, private cabins and virtual offices in Delhi and Gurgaon, plus live Google reviews of each.",
+      "robots": "noindex, follow",
+      "canonical": "https://livance.co.in/testimonials",
+      "og": [
+        "What Livance customers say, in their own words.",
+        "Written testimonials from Livance customers using dedicated seats, private cabins and virtual offices in Delhi and Gurgaon, plus live Google reviews of each.",
+        "https://livance.co.in/testimonials",
+        "website"
+      ],
+      "schema": "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://livance.co.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Testimonials\",\"item\":\"https://livance.co.in/testimonials\"}]}]}",
+      "links": [
+        "#main",
+        "/",
+        "/contact",
+        "/contact?page=%2Ftestimonials",
+        "/day-pass",
+        "/dedicated-seats",
+        "/gallery",
+        "/locations",
+        "/locations/ghitorni",
+        "/locations/nh-8",
+        "/meeting-rooms",
+        "/privacy-policy",
+        "/refund-policy",
+        "/terms",
+        "/user-login",
+        "/virtual-office",
+        "/virtual-office/company-registration",
+        "/virtual-office/gst-registration",
+        "/workspaces",
+        "https://wa.me/919217060206",
+        "tel:+918796161489",
+        "tel:+919217060206"
+      ]
+    }
+  ]
+}
