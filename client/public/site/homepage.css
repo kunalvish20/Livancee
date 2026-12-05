@@ -40,19 +40,33 @@
 .home-section .workspace-description{font-size:.92rem;line-height:1.7}
 .home-section[data-section="Workspace options"] .section-copy>p{font-size:.88rem;max-width:80ch}
 .home-section[data-section="Our two centres"]{background:var(--alt)}
-.home-section[data-section="Our two centres"] .section-copy{gap:24px}
-.home-section[data-section="Our two centres"] .section-copy>p:nth-child(-n+2){padding:40px;border-radius:22px;min-height:300px;border:1px solid var(--line);gap:18px;background:var(--surface);box-shadow:none}
-.home-section[data-section="Our two centres"] .section-copy>p:nth-child(-n+2) strong{font:650 clamp(1.7rem,2.3vw,2.2rem)/1.15 var(--f-display);letter-spacing:-.03em;max-width:380px}
-.home-section[data-section="Our two centres"] .section-copy>p:nth-child(-n+2)>.link{margin-top:auto;width:fit-content;text-decoration:none;border-bottom:1px solid var(--orange);padding-bottom:4px;color:var(--ink)}
-.home-section[data-section="Our two centres"] .section-copy>p:nth-child(3){font-size:.88rem}
+.home-section[data-section="Our two centres"] .section-title{margin-bottom:34px}
+.home-section[data-section="Our two centres"] .section-copy{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.centre-card{display:flex;flex-direction:column;gap:20px;min-width:0;min-height:340px;padding:clamp(26px,3vw,42px);border:1px solid var(--line);border-radius:22px;background:var(--surface)}
+.centre-card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.centre-index{font-size:.72rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink)}
+.centre-size{padding:6px 12px;border:1px solid var(--line);border-radius:99px;color:var(--ink);font-size:.77rem;font-weight:650;white-space:nowrap}
+.centre-card h3{max-width:16ch;margin:0;color:var(--ink);font:650 clamp(1.65rem,2.15vw,2.2rem)/1.16 var(--f-display);letter-spacing:-.035em}
+.centre-card .centre-address{max-width:50ch;color:var(--muted);font-size:.95rem;line-height:1.55;white-space:normal}
+.centre-card-footer{display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap;margin-top:auto;padding-top:20px;border-top:1px solid var(--line)}
+.centre-card-footer .link{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-size:.9rem;text-decoration:none!important}
+.centre-card-footer .link:after{content:'→';color:var(--orange-ink);font-size:1.15rem;line-height:1}
+.centre-phone{color:var(--muted);font-size:.86rem;white-space:nowrap}
+.centre-phone a{color:var(--ink);text-decoration:none!important}
+.centre-card a:hover,.centre-hours a:hover{text-decoration:underline!important;text-underline-offset:4px}
+.centre-card a:focus-visible,.centre-hours a:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+.centre-hours{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px 30px;flex-wrap:wrap;padding:18px 4px 0;color:var(--muted);font-size:.87rem;line-height:1.5}
+.centre-hours .link{color:var(--orange-ink);font-weight:700;text-decoration:none!important;white-space:nowrap}
 .home-section[data-section="How it works"]{background:var(--bg)}
-.home-section[data-section="How it works"] .section-inner{grid-template-columns:1fr 1.4fr}
-.home-section[data-section="How it works"] .section-copy{counter-reset:process;gap:0}
-.home-section[data-section="How it works"] .section-copy>p{padding:28px 0 28px 55px;position:relative;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none}
-.home-section[data-section="How it works"] .section-copy>p:nth-child(-n+2){counter-increment:process}
-.home-section[data-section="How it works"] .section-copy>p:nth-child(-n+2):before{content:counter(process,decimal-leading-zero);position:absolute;left:0;top:30px;font-size:.78rem;font-weight:700;color:var(--orange-ink)}
-.home-section[data-section="How it works"] .section-copy>p strong{display:block;font:650 1.45rem var(--f-display);margin-bottom:10px}
-.home-section[data-section="How it works"] .section-copy>p:last-child{padding:22px 0;font-size:.88rem;border:0}
+.home-section[data-section="How it works"] .section-inner{display:block}
+.home-section[data-section="How it works"] .section-title{margin-bottom:34px}
+.home-section[data-section="How it works"] .section-copy{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.process-card{min-width:0;padding:clamp(26px,3vw,40px);border:1px solid var(--line);border-radius:22px;background:var(--alt)}
+.process-index{display:inline-grid;place-items:center;width:38px;height:38px;margin-bottom:32px;border-radius:10px;background:var(--ink);color:var(--surface);font-size:.8rem;font-weight:750}
+.process-card h3{margin:0 0 12px;color:var(--ink);font:650 clamp(1.55rem,2vw,2rem)/1.2 var(--f-display);letter-spacing:-.03em}
+.process-card p{max-width:56ch;color:var(--muted);font-size:.98rem;line-height:1.7}
+.home-section[data-section="How it works"] .section-copy>.process-note{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin:4px 0 0;padding:17px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--muted);font-size:.87rem;line-height:1.5}
+.process-note:before{content:'';display:block;flex:none;width:8px;height:8px;border-radius:50%;background:var(--orange)}
 .home-section[data-section="What customers tell us"]{background:var(--ink);color:var(--surface);padding:80px 0}
 .home-section[data-section="What customers tell us"] h2{color:var(--surface);font-size:clamp(1.8rem,2.5vw,2.6rem)}
 .home-section[data-section="What customers tell us"] .eyebrow{color:var(--line-2)}
@@ -71,8 +85,25 @@
 .home-section.final-cta .eyebrow{color:var(--orange-ink)}
 .home-section.final-cta .section-copy>p:last-child{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.9rem}
 .home-section.final-cta .btn{margin:0 14px 0 0}
-.home-section[aria-labelledby="inline-enquiry-title"]{background:var(--bg)}
-.home-section .enquiry-form{padding:36px;border-radius:22px;box-shadow:none;background:var(--alt);border:1px solid var(--line)}
+.home-section[aria-labelledby="inline-enquiry-title"]{display:flex;align-items:center;min-height:100svh;min-height:100dvh;padding:clamp(32px,4vh,52px) 0;background:var(--bg)}
+.home-section[aria-labelledby="inline-enquiry-title"] .section-inner{width:100%;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(36px,5vw,88px);align-items:center}
+.home-section[aria-labelledby="inline-enquiry-title"] .section-title{max-width:480px;gap:18px}
+.home-section[aria-labelledby="inline-enquiry-title"] .section-title h2{max-width:10ch;font-size:clamp(3rem,5vw,4.6rem);line-height:1.04}
+.home-section[aria-labelledby="inline-enquiry-title"] .section-title p:not(.eyebrow){max-width:38ch;color:var(--muted);font-size:1.05rem;line-height:1.6}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form{width:100%;max-width:none;gap:14px;padding:clamp(24px,2.5vw,36px);border:1px solid var(--line);border-radius:22px;background:var(--alt);box-shadow:none}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .f2{gap:14px}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .field{display:block;min-width:0;color:var(--ink);font-size:.84rem;font-weight:650;line-height:1.35}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .required{display:inline;margin-left:2px;vertical-align:baseline}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .field input,.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .field select{display:block;min-height:46px;margin-top:7px;background:var(--surface);color:var(--ink)}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form select:required:invalid{color:var(--muted)}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .field input:focus-visible,.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .field select:focus-visible,.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .small{margin:2px 0 0;font-size:.78rem;line-height:1.5}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form button[type="submit"]{width:100%;min-height:50px;margin:0}
+.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form [role="status"]:empty{display:none}
 @media(max-width:1100px){.home-section .section-inner{gap:36px}.home-section[data-section="Virtual office plans"] ul{grid-template-columns:repeat(3,minmax(0,1fr))}.home-section[data-section="Virtual office plans"] li{padding:26px}.home-section[data-section="Workspace options"] ul{grid-template-columns:repeat(2,minmax(0,1fr))}.home-section[data-section="Workspace options"] li:nth-child(2){border-right:0}.home-section[data-section="Workspace options"] li:nth-child(n+3){border-top:1px solid var(--line)}.home-section[data-section="Workspace options"] li:nth-child(3){padding-left:0}}
 @media(max-width:800px){.home-section{padding:64px 0}.home-section[data-section="Questions people ask"] .section-inner,.home-section[data-section="How it works"] .section-inner{grid-template-columns:1fr}.home-section .choice-cards>p{padding:28px}.home-section[data-section="Virtual office plans"] ul{grid-template-columns:1fr}.home-section[data-section="Virtual office plans"] li{min-height:0;border-right:0;border-bottom:1px solid var(--line);gap:22px;padding:30px}.home-section[data-section="Virtual office plans"] li:last-child{border-bottom:0}.home-section .plan-name{min-height:0}.home-section .plan-period{margin:0 0 16px}.home-section[data-section="Our two centres"] .section-copy>p:nth-child(-n+2){padding:28px}.home-section[data-section="What customers tell us"]{padding:64px 0}}
 @media(max-width:640px){.home-section .section-title h2{font-size:2.35rem}.home-section .choice-cards{grid-template-columns:1fr}.home-section .choice-cards>p{min-height:340px}.home-section[data-section="Workspace options"] ul{grid-template-columns:1fr}.home-section[data-section="Workspace options"] li{min-height:0;padding:26px 0;border-right:0;border-top:1px solid var(--line);gap:16px}.home-section[data-section="Workspace options"] li:first-child{border-top:0}.home-section .enquiry-form{padding:22px}.home-section.final-cta .section-copy>p:last-child{gap:10px}.home-section.final-cta .btn{width:100%;margin-bottom:12px}.home-section[data-section="Our two centres"] .section-copy>p:nth-child(-n+2){min-height:300px}}
+@media(max-width:760px){.home-section[data-section="Our two centres"] .section-copy,.home-section[data-section="How it works"] .section-copy{grid-template-columns:1fr}.centre-card{min-height:0}.centre-hours,.home-section[data-section="How it works"] .section-copy>.process-note{grid-column:auto}.process-index{margin-bottom:24px}}
+@media(max-width:420px){.centre-card-footer{align-items:flex-start;flex-direction:column}.centre-hours{align-items:flex-start;flex-direction:column;padding-top:8px}.process-card{padding:26px}}
+@media(max-width:980px){.home-section[aria-labelledby="inline-enquiry-title"]{min-height:auto;padding:64px 0}.home-section[aria-labelledby="inline-enquiry-title"] .section-inner{grid-template-columns:1fr;gap:28px}.home-section[aria-labelledby="inline-enquiry-title"] .section-title h2{max-width:none;font-size:clamp(2.6rem,6vw,3.6rem)}}
+@media(max-width:640px){.home-section[aria-labelledby="inline-enquiry-title"]{padding:56px 0}.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form{padding:22px;gap:16px}.home-section[aria-labelledby="inline-enquiry-title"] .enquiry-form .f2{gap:16px}.home-section[aria-labelledby="inline-enquiry-title"] .section-title{gap:12px}.home-section[aria-labelledby="inline-enquiry-title"] .section-title h2{font-size:2.6rem}}

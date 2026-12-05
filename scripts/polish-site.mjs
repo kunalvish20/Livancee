@@ -14,6 +14,29 @@ const bookingFinder = `<form class="booking-finder" data-booking-finder aria-lab
   <p class="booking-note" role="status" aria-live="polite"></p>
 </form>`;
 
+function polishCentres(section) {
+  let index = 0;
+  section = section.replace(/<p><strong>([^<]+)<\/strong>\s*([\s\S]*?)\s*Call\s*(<a\b[^>]*>[\s\S]*?<\/a>)\s*(<a class="link"[^>]*>[\s\S]*?<\/a>)<\/p>/g, (_, title, details, phone, link) => {
+    const match = details.trim().match(/^([\d,]+ sq ft\.)\s*([\s\S]*)$/);
+    if (!match) return _;
+    index++;
+    const city = title.split(',')[0];
+    return `<article class="centre-card"><div class="centre-card-top"><span class="centre-index">0${index} / ${city}</span><span class="centre-size">${match[1]}</span></div><h3>${title}</h3><p class="centre-address">${match[2].trim()}</p><div class="centre-card-footer">${link}<span class="centre-phone">Call ${phone}</span></div></article>`;
+  });
+  section = section.replace(/<p>(Open Monday to Saturday:[\s\S]*?)\s*(<a class="link"[^>]*>See all locations<\/a>)<\/p>/, '<div class="centre-hours"><span>$1</span>$2</div>');
+  return section;
+}
+
+function polishProcess(section) {
+  let index = 0;
+  section = section.replace(/<p><strong>(Virtual office|Workspace):<\/strong>\s*([\s\S]*?)<\/p>/g, (_, title, detail) => {
+    index++;
+    const sentence = detail.trim().replace(/^./, character => character.toUpperCase());
+    return `<article class="process-card"><span class="process-index" aria-hidden="true">0${index}</span><h3>${title}</h3><p>${sentence}</p></article>`;
+  });
+  return section.replace(/<p>(Our team usually replies[\s\S]*?)<\/p>/, '<p class="process-note">$1</p>');
+}
+
 export function polishPage(html, page) {
   html = html.replace('<script type="application/ld+json">', '<link rel="stylesheet" href="/site/select.css"><script type="application/ld+json">');
   html = html.replace('<div class="hdr-actions">', '<div class="hdr-actions"><a class="member-link" href="/user-login">Member login</a>');
@@ -35,6 +58,11 @@ export function polishPage(html, page) {
         const split = body.indexOf(':');
         return `<li><span class="workspace-index" aria-hidden="true">0${index}</span><div class="workspace-name">${body.slice(0, split)}</div><div class="workspace-description">${body.slice(split + 1).trim()}</div></li>`;
       });
+    }
+    if (section.includes('data-section="Our two centres"')) section = polishCentres(section).replace('data-section="Our two centres"', 'id="centres" data-section="Our two centres"');
+    if (section.includes('data-section="How it works"')) section = polishProcess(section).replace('data-section="How it works"', 'id="how-it-works" data-section="How it works"');
+    if (section.includes('aria-labelledby="inline-enquiry-title"')) {
+      section = section.replace('<div class="section-title"><h2 id="inline-enquiry-title">', '<div class="section-title"><p class="eyebrow">GET IN TOUCH</p><h2 id="inline-enquiry-title">');
     }
     return section;
   });

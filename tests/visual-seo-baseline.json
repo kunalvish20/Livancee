@@ -218,7 +218,12 @@
         "Tell us what you need",
         "Send an enquiry"
       ],
-      "h3": [],
+      "h3": [
+        "Delhi, near Ghitorni metro station",
+        "Gurgaon, on NH-8",
+        "Virtual office",
+        "Workspace"
+      ],
       "title": "Coworking &amp; Virtual Office in Delhi and Gurgaon | Livance",
       "description": "Livance gives you a professional workspace in Delhi NCR without setting up your own office. Dedicated seats, cabins and virtual offices in Delhi and Gurgaon.",
       "robots": "index, follow",

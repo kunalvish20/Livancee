@@ -51,7 +51,7 @@ if (process.argv.includes('--write-baseline')) {
   }
   const home = renderPage(pages[0]);
   assert.match(home, /class="home-hero-media"/);
-  assert.match(home, /src="\/site\/gh-workspace.webp"/);
+  assert.match(home, /src="\/site\/gh-reception.webp"/);
   assert.match(home, /data-booking-finder/);
   for (const tab of ['Meeting room', 'Day pass', 'Virtual office', 'Dedicated desk']) assert.ok(home.includes(tab));
   console.log('24 route SEO, links, approved copy source, publication rules, hero and booking tabs preserved');

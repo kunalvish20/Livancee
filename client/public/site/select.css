@@ -78,6 +78,10 @@ select:not([multiple]):not([size]) optgroup {
   height: 52px;
 }
 
+.booking-fields select:not([multiple]):not([size]) {
+  padding-block: 0;
+}
+
 /* Keep the platform picker on touch devices. Desktop engines with customizable
    selects get the same surface, spacing, and active state inside the menu. */
 @media (min-width: 641px) and (pointer: fine) {
@@ -85,6 +89,10 @@ select:not([multiple]):not([size]) optgroup {
     select:not([multiple]):not([size]),
     select:not([multiple]):not([size])::picker(select) {
       appearance: base-select;
+    }
+
+    select:not([multiple]):not([size]) {
+      align-items: center;
     }
 
     select:not([multiple]):not([size])::picker-icon {
@@ -102,8 +110,10 @@ select:not([multiple]):not([size]) optgroup {
     }
 
     select:not([multiple]):not([size]) option {
+      display: flex;
+      align-items: center;
       min-height: 42px;
-      padding: 10px 12px;
+      padding: 0 12px;
       border-radius: 8px;
       font-weight: 500;
     }
