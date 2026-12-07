@@ -1,4 +1,4 @@
--- Run after 001, 002 and 003 in the existing Supabase project.
+-- Run after 001, 002 and 003. Rerunnable; no existing enquiry rows are changed.
 -- Email is optional in the approved SEOILabs enquiry form. Existing email checks
 -- continue to reject invalid non-NULL email addresses; SQL CHECK accepts NULL.
 begin;

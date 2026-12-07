@@ -745,7 +745,7 @@ module.exports = { esc, markdown, inline, plain, slugify, readMinutes };
   var KEY = 'livance-demo-v3';
   // Exact source UI; network bridge is provided by its React parent.
   var BRIDGE = window.parent && window.parent !== window && window.parent.LIVANCE_BRIDGE;
-  var CONNECTED = !!(BRIDGE && BRIDGE.enabled);
+  var CONNECTED = !!BRIDGE; // Keep demo-password authentication disabled in login preview.
   var liveReady = false, liveRole = null, liveTimer = null, liveSaving = false, liveDirty = false, liveRequest = 0;
   function liveFail(e) { toast('Sync error: ' + (e && e.message || e)); if (window.parent) window.parent.dispatchEvent(new CustomEvent('livance-live-error', {detail: e && e.message || String(e)})); }
   function setIdentity(u) {

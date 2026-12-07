@@ -52,4 +52,13 @@ assert.equal(admin.result.identity.role,'admin');
 assert.equal(admin.result.data.leads.length,0);
 assert.equal(admin.events.length,2);
 
+const previewContext={bridgeTest:{configured:false,supabase:{}},window:{location:{pathname:'/admin'}},structuredClone,Set,Number,Date,Error,setTimeout,clearTimeout};
+vm.runInNewContext(source,previewContext,{filename:'live-bridge.js'});
+const preview=await previewContext.bridge.bootstrap({users:[{email:'demo@example.com',password:'demo'}],bookings:[{id:1}],session:1});
+assert.equal(preview.identity,null);
+assert.equal(preview.data.users.length,0);
+assert.equal(preview.data.bookings.length,0);
+assert.equal(preview.data.session,null);
+await assert.rejects(previewContext.bridge.signIn('demo@example.com','demo'),/not configured yet/);
+
 console.log('✓ Dashboard opens when optional live requests fail');

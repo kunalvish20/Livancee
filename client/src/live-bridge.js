@@ -43,7 +43,7 @@ const bridge={
  numericId,
  publicPreview:withoutDemoRecords,
  async bootstrap(seed){
-  if(!configured)return {data:seed,identity:null,version:0};
+  if(!configured)return {data:withoutDemoRecords(seed),identity:null,version:0};
   let identity=null;try{identity=await currentIdentity()}catch(e){reportError(e);if(window.location?.pathname.startsWith('/admin'))throw e}
   if(window.location?.pathname.startsWith('/admin')&&!identity)return {data:withoutDemoRecords(seed),identity:null,version:0};
   const admin=identity?.role==='admin';
@@ -68,8 +68,8 @@ const bridge={
   if(admin&&!snap.data){try{const saved=await request('/admin/state',{method:'PUT',authenticated:true,body:{version:0,data}});version=saved.version}catch(error){if(!/another session|already exists/i.test(error.message))throw error;const latest=await request('/admin/state',{authenticated:true});version=latest.version;data=latest.data||data}}
   return {data,identity,version};
  },
- async signIn(email,password){const {error}=await deadline(supabase.auth.signInWithPassword({email,password}),12000,'Supabase sign-in');if(error)throw Error(error.message);return await currentIdentity()},
- async signUp({name,email,phone,password}){const {data,error}=await supabase.auth.signUp({email,password,options:{data:{full_name:name,phone}}});if(error)throw Error(error.message);return {needsVerification:!data.session,identity:data.session?await currentIdentity():null}},
+ async signIn(email,password){if(!configured)throw Error('Supabase login is not configured yet. Add the publishable key and restart the dev server.');const {error}=await deadline(supabase.auth.signInWithPassword({email,password}),12000,'Supabase sign-in');if(error)throw Error(error.message);return await currentIdentity()},
+ async signUp({name,email,phone,password}){if(!configured)throw Error('Supabase login is not configured yet. Add the publishable key and restart the dev server.');const {data,error}=await supabase.auth.signUp({email,password,options:{data:{full_name:name,phone}}});if(error)throw Error(error.message);return {needsVerification:!data.session,identity:data.session?await currentIdentity():null}},
  async signOut(){const {error}=await supabase.auth.signOut();if(error)throw Error(error.message);version=0},
  async persist(data){if(!configured)return;const result=await request('/admin/state',{method:'PUT',authenticated:true,body:{version,data}});version=result.version;return version},
  submitLead:d=>request('/enquiries',{method:'POST',body:d}),

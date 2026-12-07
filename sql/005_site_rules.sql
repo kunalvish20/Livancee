@@ -1,4 +1,4 @@
--- Run after 001–004. Safe to rerun. No existing rows are deleted.
+﻿-- Run after 001-004. Safe to rerun on fresh and existing projects; no rows are deleted.
 begin;
 alter table public.livance_enquiries alter column email drop not null;
 alter table public.livance_enquiries add column if not exists service varchar(80);

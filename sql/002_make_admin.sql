@@ -9,7 +9,7 @@ declare missing_email text;
 begin
   select allowed.email into missing_email
   from (values
-    ('kunalvishwakarma2903@gmail.com'),
+    ('kunalvishwakarmaa20@gmail.com'),
     ('shwetaansh@livance.co.in'),
     ('labs@seoinformatica.com')
   ) as allowed(email)
@@ -25,24 +25,24 @@ begin
   where role = 'admin'
     and id not in (
       select u.id from auth.users u
-      where lower(u.email) in ('kunalvishwakarma2903@gmail.com', 'shwetaansh@livance.co.in', 'labs@seoinformatica.com')
+      where lower(u.email) in ('kunalvishwakarmaa20@gmail.com', 'shwetaansh@livance.co.in', 'labs@seoinformatica.com')
     );
 
   insert into public.profiles (id, role)
   select u.id, 'admin' from auth.users u
-  where lower(u.email) in ('kunalvishwakarma2903@gmail.com', 'shwetaansh@livance.co.in', 'labs@seoinformatica.com')
+  where lower(u.email) in ('kunalvishwakarmaa20@gmail.com', 'shwetaansh@livance.co.in', 'labs@seoinformatica.com')
   on conflict (id) do update set role = 'admin';
 end $$;
 
 -- Admin policies already call this function. Only these three Auth users qualify.
 create or replace function public.is_admin()
-returns boolean language sql stable security definer set search_path = public as $$
+returns boolean language sql stable security definer set search_path = '' as $$
   select exists (
     select 1 from public.profiles p
     join auth.users u on u.id = p.id
     where p.id = auth.uid()
       and p.role = 'admin'
-      and lower(u.email) in ('kunalvishwakarma2903@gmail.com', 'shwetaansh@livance.co.in', 'labs@seoinformatica.com')
+      and lower(u.email) in ('kunalvishwakarmaa20@gmail.com', 'shwetaansh@livance.co.in', 'labs@seoinformatica.com')
   )
 $$;
 commit;

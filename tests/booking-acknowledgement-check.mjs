@@ -10,6 +10,8 @@ const html=bookingAcknowledgement({
 assert.match(html,/Booking request acknowledgement/);
 assert.match(html,/This is not a payment receipt or tax invoice/);
 assert.match(html,/Payment received<\/span><b>No<\/b>/);
+const unpriced=bookingAcknowledgement({id:'39f79610-f204-4b3e-b0be-1300a5e619c2',kind:'meeting_room',status:'requested',requested_total_paise:0});
+assert.match(unpriced,/Estimated amount<\/span><b>To be confirmed<\/b>/);
 assert.match(html,/₹118\.00/);
 assert.doesNotMatch(html,/<script>alert\(1\)<\/script>/);
 assert.match(html,/&lt;script&gt;alert\(1\)&lt;\/script&gt;/);

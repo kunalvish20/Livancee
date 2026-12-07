@@ -1,6 +1,6 @@
 const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const displayDate=value=>{const date=new Date(value);return Number.isNaN(date.getTime())?'To be confirmed':new Intl.DateTimeFormat('en-IN',{dateStyle:'medium',timeZone:'Asia/Kolkata'}).format(date)};
-const amount=value=>Number.isFinite(Number(value))?new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(Number(value)/100):'To be confirmed';
+const amount=value=>Number(value)>0&&Number.isFinite(Number(value))?new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'}).format(Number(value)/100):'To be confirmed';
 const service=row=>({meeting_room:'Meeting room',day_pass:'Day pass',virtual_office:'Virtual office',credits:'Workspace credits'}[row.kind]||'Workspace');
 const details=row=>[
   ['Booking reference',row.id],['Service',service(row)],['Centre',row.centre||'To be confirmed'],

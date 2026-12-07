@@ -13,6 +13,7 @@ const policyBlocked=bookingRoute&&!local&&!(siteSettings.privacyApproved&&siteSe
 const pathname=window.location.pathname;
 const params=new URLSearchParams(window.location.search);
 const mapped=pathname==='/virtual-office/checkout'?'/checkout-vo':pathname==='/book'?'/meeting-rooms':pathname==='/user-login'?'/login':pathname;
+const loginPreview=admin||mapped==='/login'||mapped==='/dashboard';
 if(mapped==='/checkout-vo'){const plan=params.get('plan');if(!['gst','company',...(siteSettings.businessAddressCheckoutApproved?['address']:[])].includes(plan))params.delete('plan');const centre=params.get('centre');if(centre==='delhi')params.set('centre','ghitorni');else if(centre==='gurgaon')params.set('centre','gurugram');else if(!['ghitorni','gurugram'].includes(centre))params.delete('centre');}
 const initialRoute=(admin?'/admin':mapped)+(params.size?'?'+params.toString():'');
 window.LIVANCE_SETTINGS=siteSettings;
@@ -24,10 +25,10 @@ function App(){const[error,setError]=useState('');const[notice,setNotice]=useSta
  window.addEventListener('livance-live-error',fn);return()=>window.removeEventListener('livance-live-error',fn);
  },[]);
  return <main className="livance-preview">
-  {!bridge.enabled&&<div className="live-banner" role="status">UI preview only — Add Supabase settings and run SQL 001 + 002 + 003 to enable real login, data and emails.</div>}
+  {!bridge.enabled&&<div className="live-banner" role="status">Login preview only — Add a real Supabase publishable key to .env.local and restart the dev server to sign in.</div>}
   {notice&&<div className="live-alert" role="alert">{notice}</div>}
   {policyBlocked?<div className="livance-error" role="status"><h1>Online booking is not yet enabled.</h1><p>Contact Livance for assistance while the legal policies are being approved.</p><a href="/contact">Contact Livance</a></div>:error?<div className="livance-error">Unable to load the original Livance interface. {error}</div>:
-  !bridge.enabled?<div className="livance-error" role="alert">Member and admin features need Supabase settings. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to .env.local, then restart the dev server.</div>:
+  !bridge.enabled&&!loginPreview?<div className="livance-error" role="alert">Member and admin features need Supabase settings. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to .env.local, then restart the dev server.</div>:
   <iframe className="livance-frame" title={admin?'Livance admin':'Livance website'} src={source} onError={()=>setError('The reference HTML did not load.')} allow="clipboard-write"/>}
  </main>}
 createRoot(document.getElementById('root')).render(<App/>);
