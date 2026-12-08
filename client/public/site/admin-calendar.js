@@ -108,10 +108,20 @@
       shownMonth = new Date(selected.getFullYear(), selected.getMonth(), 1);
       render();
       popover.hidden = false;
-      popover.classList.remove('open-above');
+      popover.classList.remove('open-above', 'is-viewport');
+      popover.style.top = '';
+      popover.style.left = '';
       if (window.innerWidth > 600) {
         var bounds = popover.getBoundingClientRect();
-        if (bounds.bottom > window.innerHeight - 12 && wrapper.getBoundingClientRect().top > bounds.height + 12) popover.classList.add('open-above');
+        var anchor = wrapper.getBoundingClientRect();
+        if (bounds.bottom > window.innerHeight - 12) {
+          if (anchor.top > bounds.height + 12) popover.classList.add('open-above');
+          else {
+            popover.classList.add('is-viewport');
+            popover.style.left = Math.max(12, Math.min(anchor.right - bounds.width, window.innerWidth - bounds.width - 12)) + 'px';
+            popover.style.top = Math.max(12, (window.innerHeight - Math.min(bounds.height, window.innerHeight - 24)) / 2) + 'px';
+          }
+        }
       }
       trigger.setAttribute('aria-expanded', 'true');
       activeClose = close;
