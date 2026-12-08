@@ -19,7 +19,7 @@
 }
 
 .centre-details .field > input,
-.centre-details .field > select {
+.adm .centre-details .field > select:not([multiple]):not([size]) {
   height: 56px;
   min-height: 56px;
 }
